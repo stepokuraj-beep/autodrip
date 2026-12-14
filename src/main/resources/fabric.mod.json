@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "dripauto",
+  "version": "${version}",
+  "name": "DripAuto",
+  "description": "Automatyczne zrzucanie dripstone przez klape.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.dripauto.DripAuto"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.4", "fabric-api": "*" }
+}
